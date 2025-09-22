@@ -1,7 +1,5 @@
 Welcome to the Systems Without Number (SWN,CWN,AWN) for Foundry VTT wiki!
 
-# Basics
-
 ## Character Creation
 
 1. Create a new **Actor** of type **Character**
